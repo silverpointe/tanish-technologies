@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tanish Technologies Pvt. Ltd. | Industrial Fabrication &amp; Engineering, Bangalore</title>
+<meta name="description" content="ISO 9001:2008 certified industrial fabrication company in Peenya, Bangalore. CNC laser cutting, press brake, welding &amp; precision sheet metal fabrication since 2004.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #11163f;
+  --navy-deep: #0a0e2e;
+  --steel: #6b7280;
+  --steel-light: #e7e9ee;
+  --paper: #f6f7fb;
+  --white: #ffffff;
+  --ink: #1c1f2a;
+  --accent: #ff6a39;
+  --accent-deep: #e0501f;
+
+  --font-display: 'Rajdhani', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --container: 1180px;
+  --radius: 4px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--white);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img, svg { display: block; max-width: 100%; }
+a { color: inherit; }
+ul, ol { list-style: none; }
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--steel-light);
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 76px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+.brand-mark { width: 38px; height: 38px; flex-shrink: 0; }
+.brand-text { display: flex; flex-direction: column; line-height: 1.1; }
+.brand-name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.35rem;
+  letter-spacing: 0.12em;
+  color: var(--navy);
+}
+.brand-sub {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.14em;
+  color: var(--steel);
+  text-transform: uppercase;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+}
+.main-nav a {
+  text-decoration: none;
+  color: var(--ink);
+  padding: 6px 2px;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.15s, color 0.15s;
+}
+.main-nav a:hover { border-color: var(--accent); color: var(--navy); }
+.nav-cta {
+  background: var(--navy);
+  color: var(--white) !important;
+  padding: 10px 20px;
+  border-radius: var(--radius);
+  border-bottom: none !important;
+}
+.nav-cta:hover { background: var(--accent); }
+
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+}
+.nav-toggle span { width: 24px; height: 2px; background: var(--navy); }
+
+/* ---------- Hero ---------- */
+.hero {
+  background: var(--navy-deep);
+  color: var(--white);
+  padding: 90px 0 70px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+  background-size: 56px 56px;
+  pointer-events: none;
+}
+.hero-inner { position: relative; z-index: 1; max-width: 760px; }
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  color: var(--accent);
+  text-transform: uppercase;
+  margin: 0 0 22px;
+}
+.hero h1 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.6rem, 6vw, 4.6rem);
+  line-height: 1.05;
+  letter-spacing: 0.01em;
+  margin: 0 0 24px;
+  text-transform: uppercase;
+}
+.hero h1 span { color: var(--accent); }
+.hero-lead {
+  font-size: 1.1rem;
+  color: #b9bdd8;
+  max-width: 560px;
+  margin: 0 0 36px;
+}
+.hero-actions { display: flex; gap: 14px; margin-bottom: 56px; }
+
+.btn {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  padding: 14px 30px;
+  border-radius: var(--radius);
+  border: 2px solid transparent;
+  transition: transform 0.12s ease, background 0.15s, color 0.15s, border-color 0.15s;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn-primary { background: var(--accent); color: var(--white); }
+.btn-primary:hover { background: var(--accent-deep); }
+.btn-ghost { border-color: rgba(255,255,255,0.3); color: var(--white); }
+.btn-ghost:hover { border-color: var(--white); background: rgba(255,255,255,0.06); }
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, max-content);
+  gap: 0;
+  border-top: 1px solid rgba(255,255,255,0.12);
+  padding-top: 28px;
+}
+.hero-stats div {
+  display: flex;
+  flex-direction: column;
+  padding-right: 48px;
+  border-right: 1px solid rgba(255,255,255,0.12);
+  margin-right: 48px;
+}
+.hero-stats div:last-child { border-right: none; margin-right: 0; padding-right: 0; }
+.hero-stats dt {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.6rem;
+}
+.hero-stats dd {
+  margin: 4px 0 0;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #8c91b8;
+}
+
+/* ---------- Section scaffolding ---------- */
+section { padding: 88px 0; }
+.section-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  color: var(--accent-deep);
+  text-transform: uppercase;
+  margin: 0 0 12px;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.9rem, 3.6vw, 2.8rem);
+  color: var(--navy-deep);
+  margin: 0 0 18px;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+.section-lead {
+  color: var(--steel);
+  max-width: 640px;
+  margin: 0 0 40px;
+  font-size: 1.02rem;
+}
+
+/* ---------- About ---------- */
+.about { background: var(--paper); }
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 56px;
+  align-items: start;
+}
+.about-copy p { color: #444b5e; margin: 0 0 18px; max-width: 600px; }
+.about-copy p:last-child { margin-bottom: 0; }
+.about-figures {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.figure-card {
+  background: var(--white);
+  border: 1px solid var(--steel-light);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+.figure-card dt {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 2.2rem;
+  color: var(--navy);
+  line-height: 1;
+}
+.figure-card dd {
+  margin-top: 8px;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--steel);
+}
+
+/* ---------- Capabilities ---------- */
+.cap-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  border: 1px solid var(--steel-light);
+  background: var(--steel-light);
+}
+.cap-card {
+  background: var(--white);
+  padding: 32px;
+  transition: background 0.15s;
+}
+.cap-card:hover { background: var(--paper); }
+.cap-top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 18px; }
+.cap-icon { width: 40px; height: 40px; color: var(--navy); }
+.cap-icon svg { width: 100%; height: 100%; }
+.cap-num {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--accent-deep);
+}
+.cap-card h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.25rem;
+  margin: 0 0 8px;
+  color: var(--navy-deep);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+.cap-card p { margin: 0; font-size: 0.94rem; color: #555c70; max-width: 440px; }
+
+/* ---------- Products ---------- */
+.products { background: var(--paper); }
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  border: 1px solid var(--steel-light);
+  background: var(--steel-light);
+}
+.product-card {
+  background: var(--white);
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.product-icon {
+  width: 44px; height: 44px;
+  flex-shrink: 0;
+  color: var(--accent-deep);
+}
+.product-icon svg { width: 100%; height: 100%; }
+.product-card .pn {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--steel);
+  display: block;
+  margin-bottom: 4px;
+}
+.product-card h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--navy-deep);
+  margin: 0;
+}
+
+/* ---------- Machinery table ---------- */
+.table-wrap {
+  border: 1px solid var(--steel-light);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--white);
+}
+.machine-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+}
+.machine-table thead th {
+  background: var(--navy);
+  color: var(--white);
+  text-align: left;
+  padding: 14px 18px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+}
+.machine-table th:last-child, .machine-table td:last-child { text-align: right; }
+.machine-table th:first-child, .machine-table td:first-child { width: 50px; color: var(--steel); }
+.machine-table td {
+  padding: 11px 18px;
+  border-bottom: 1px solid var(--steel-light);
+}
+.machine-table tbody tr:last-child td { border-bottom: none; }
+.machine-table tbody tr:hover { background: var(--paper); }
+
+/* ---------- Customers ---------- */
+.customers { background: var(--paper); }
+.customer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  border: 1px solid var(--steel-light);
+  background: var(--steel-light);
+}
+.customer-chip {
+  background: var(--white);
+  padding: 22px 24px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.98rem;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--navy-deep);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.customer-chip .cn {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--steel);
+  font-weight: 400;
+}
+
+/* ---------- Quality / certification band ---------- */
+.quality {
+  background: var(--navy);
+  color: var(--white);
+}
+.quality-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+.quality h2 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.8rem, 3.2vw, 2.4rem);
+  text-transform: uppercase;
+  margin: 0 0 16px;
+}
+.quality p { color: #b9bdd8; max-width: 520px; margin: 0; }
+.quality-badges {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.qbadge {
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: var(--radius);
+  padding: 22px 16px;
+  text-align: center;
+}
+.qbadge .qval {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 6px;
+}
+.qbadge .qlabel {
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #8c91b8;
+}
+
+/* ---------- Footer / Contact ---------- */
+.site-footer {
+  background: var(--navy-deep);
+  color: var(--white);
+  padding: 80px 0 0;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 60px;
+  padding-bottom: 50px;
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+.footer-main h2 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.8rem, 3.4vw, 2.6rem);
+  text-transform: uppercase;
+  margin: 0 0 16px;
+}
+.footer-main p { color: #b9bdd8; max-width: 480px; margin: 0 0 36px; }
+.footer-contacts { display: flex; flex-direction: column; gap: 4px; }
+.contact-line {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+  transition: padding-left 0.15s, border-color 0.15s;
+}
+.contact-line:hover { padding-left: 10px; border-color: var(--accent); }
+.contact-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+.contact-value {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+.footer-address h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.3rem;
+  margin: 0 0 4px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.footer-address > p.tagline { color: #8c91b8; font-size: 0.85rem; margin: 0 0 20px; }
+.footer-address address {
+  font-style: normal;
+  color: #c6cbe6;
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+.footer-meta {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: #7d86b8;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 24px 0;
+  font-size: 0.8rem;
+  color: #7d86b8;
+}
+
+/* =========================================================
+   Responsive
+   ========================================================= */
+@media (max-width: 900px) {
+  .about-grid, .quality-grid, .footer-grid { grid-template-columns: 1fr; }
+  .about-figures { margin-top: 8px; }
+  .cap-grid, .products-grid { grid-template-columns: 1fr; }
+  .customer-grid { grid-template-columns: repeat(2, 1fr); }
+  .hero-stats { grid-template-columns: repeat(3, 1fr); }
+  .hero-stats div { padding-right: 0; border-right: none; margin-right: 0; }
+}
+
+@media (max-width: 680px) {
+  .main-nav {
+    position: absolute;
+    top: 76px; left: 0; right: 0;
+    background: var(--white);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px 24px 24px;
+    border-bottom: 1px solid var(--steel-light);
+    display: none;
+    gap: 16px;
+  }
+  .main-nav.open { display: flex; }
+  .nav-toggle { display: flex; }
+  .nav-cta { margin-top: 8px; }
+  .hero { padding: 56px 0 48px; }
+  .hero-stats { grid-template-columns: 1fr; gap: 16px; }
+  .quality-badges { grid-template-columns: 1fr; }
+  .customer-grid { grid-template-columns: 1fr; }
+  section { padding: 60px 0; }
+  .brand-sub { display: none; }
+  .product-card { flex-direction: column; align-items: flex-start; gap: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="brand">
+      <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+        <path d="M50 4 A46 46 0 0 1 50 96 L50 4 Z" fill="var(--navy)"/>
+        <g fill="var(--white)">
+          <rect x="8" y="32" width="34" height="4"/>
+          <rect x="8" y="40" width="34" height="4"/>
+          <rect x="8" y="48" width="34" height="4"/>
+          <rect x="8" y="56" width="34" height="4"/>
+          <rect x="8" y="64" width="34" height="4"/>
+        </g>
+        <path d="M50 4 L8 86 L20 96 Z" fill="var(--accent)"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">TANISH</span>
+        <span class="brand-sub">TECHNOLOGIES PVT. LTD.</span>
+      </span>
+    </a>
+    <nav class="main-nav">
+      <a href="#capabilities">Facilities</a>
+      <a href="#products">Products</a>
+      <a href="#machinery">Machinery</a>
+      <a href="#customers">Clients</a>
+      <a href="#contact" class="nav-cta">Get a Quote</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="container hero-inner">
+    <p class="eyebrow">// Peenya Industrial Area, Bangalore</p>
+    <h1>Built in steel.<br>Backed by <span>precision.</span></h1>
+    <p class="hero-lead">Engineering fabrication and manufacturing for India&rsquo;s major industrial sectors &mdash; from transformer components to structural engineering products, since 2004.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn btn-primary">Request a Quote</a>
+      <a href="#capabilities" class="btn btn-ghost">View Facilities</a>
+    </div>
+    <dl class="hero-stats">
+      <div><dt>ISO 9001:2008</dt><dd>Certified Company</dd></div>
+      <div><dt>Est. 2004</dt><dd>22+ Years Operating</dd></div>
+      <div><dt>12,000 Sq.Ft</dt><dd>Production Facility</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div>
+      <p class="section-eyebrow">// Who We Are</p>
+      <h2 class="section-title">Complete infrastructure, zero compromise</h2>
+      <div class="about-copy">
+        <p>Tanish Technologies Pvt. Ltd. has been catering to major engineering industries since its inception in 2004. We carry complete infrastructure to undertake design and manufacturing of machined and fabricated components, subassemblies and equipment.</p>
+        <p>Managed by two Directors alongside a team of specialized engineers and 19 skilled fabrication and assembly professionals, we operate with well-defined quality systems aligned to ISO 9001:2008 standards.</p>
+        <p>Our raw materials &mdash; HR and CR Sheets, Mild Steel Plates, Channels, Beams, Pipes and Angles &mdash; are sourced exclusively from reputed manufacturers, ensuring every product that leaves our floor meets the highest standards.</p>
+      </div>
+    </div>
+    <dl class="about-figures">
+      <div class="figure-card"><dt>2004</dt><dd>Founded</dd></div>
+      <div class="figure-card"><dt>12K</dt><dd>Sq.Ft Shop Floor</dd></div>
+      <div class="figure-card"><dt>22+</dt><dd>Machines on Floor</dd></div>
+      <div class="figure-card"><dt>12</dt><dd>Major Customers</dd></div>
+      <div class="figure-card"><dt>65 HP</dt><dd>Total Power</dd></div>
+      <div class="figure-card"><dt>10T</dt><dd>EOT Crane Capacity</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ CAPABILITIES ============ -->
+<section class="capabilities" id="capabilities">
+  <div class="container">
+    <p class="section-eyebrow">// Our Infrastructure</p>
+    <h2 class="section-title">Facilities</h2>
+    <p class="section-lead">Everything a fabrication job needs &mdash; cutting, forming, welding, finishing and material handling &mdash; on one 12,000 sq.ft floor.</p>
+    <div class="cap-grid">
+      <article class="cap-card">
+        <div class="cap-top">
+          <div class="cap-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><rect x="4" y="20" width="40" height="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M24 4 L24 20 M16 28 L16 44 M32 28 L32 44" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="12" r="3" fill="currentColor"/></svg>
+          </div>
+          <span class="cap-num">01</span>
+        </div>
+        <h3>CNC Laser Cutting</h3>
+        <p>3KW machine, 1500 &times; 3000mm bed, up to 20mm max material thickness.</p>
+      </article>
+      <article class="cap-card">
+        <div class="cap-top">
+          <div class="cap-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M6 14 L42 14 L42 24 L6 24 Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6 32 L42 32 L24 44 Z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <span class="cap-num">02</span>
+        </div>
+        <h3>Hydraulic Shearing &amp; Press Brake</h3>
+        <p>Full hydraulic system for precision sheet metal cutting and bending operations.</p>
+      </article>
+      <article class="cap-card">
+        <div class="cap-top">
+          <div class="cap-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="5" fill="currentColor"/><path d="M24 4 L24 17 M24 31 L24 44 M4 24 L17 24 M31 24 L44 24" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <span class="cap-num">03</span>
+        </div>
+        <h3>CO2 / MIG Welding</h3>
+        <p>24 MIG welding stations enabling continuous, high-throughput production.</p>
+      </article>
+      <article class="cap-card">
+        <div class="cap-top">
+          <div class="cap-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><rect x="8" y="8" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 24 L40 24 M24 8 L24 40" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <span class="cap-num">04</span>
+        </div>
+        <h3>Power Presses</h3>
+        <p>Two 40-ton capacity presses for heavy-duty forming and blanking operations.</p>
+      </article>
+      <article class="cap-card">
+        <div class="cap-top">
+          <div class="cap-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><rect x="4" y="6" width="40" height="36" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 18 L44 18 M4 30 L44 30" stroke="currentColor" stroke-width="1.5" opacity="0.6"/><text x="24" y="12" font-size="0"></text></svg>
+          </div>
+          <span class="cap-num">05</span>
+        </div>
+        <h3>Shop Floor</h3>
+        <p>12,000 sq.ft (60ft &times; 200ft) with 40ft shed height and 10m crane lift clearance.</p>
+      </article>
+      <article class="cap-card">
+        <div class="cap-top">
+          <div class="cap-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M8 40 L8 16 L24 6 L40 16 L40 40 Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 40 L16 26 L32 26 L32 40" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <span class="cap-num">06</span>
+        </div>
+        <h3>In-House Design Facility</h3>
+        <p>End-to-end design capability for custom fabrication requirements.</p>
+      </article>
+      <article class="cap-card">
+        <div class="cap-top">
+          <div class="cap-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><rect x="6" y="10" width="36" height="28" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 38 L14 44 M34 38 L34 44" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="24" r="6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <span class="cap-num">07</span>
+        </div>
+        <h3>Separate Painting Area</h3>
+        <p>Dedicated 3,400 sq.ft painting bay with air compressor support.</p>
+      </article>
+      <article class="cap-card">
+        <div class="cap-top">
+          <div class="cap-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><rect x="14" y="4" width="20" height="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M24 14 L24 30 M10 30 L38 30 M10 30 L10 44 M38 30 L38 44" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <span class="cap-num">08</span>
+        </div>
+        <h3>EOT Overhead Crane</h3>
+        <p>10-tonne capacity at 10m lift height &mdash; ideal for heavy assemblies.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRODUCTS ============ -->
+<section class="products" id="products">
+  <div class="container">
+    <p class="section-eyebrow">// What We Make</p>
+    <h2 class="section-title">Products</h2>
+    <p class="section-lead">From transformer components to structural assemblies &mdash; designed, cut, formed and finished in-house.</p>
+    <div class="products-grid">
+      <div class="product-card">
+        <div class="product-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="8" y="14" width="32" height="24" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 14 L16 8 M32 14 L32 8 M8 24 L40 24" stroke="currentColor" stroke-width="2"/></svg></div>
+        <div><span class="pn">01</span><h3>Distribution &amp; Power Transformers</h3></div>
+      </div>
+      <div class="product-card">
+        <div class="product-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="6" y="20" width="36" height="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 20 L14 12 L20 12 L20 20 M28 20 L28 12 L34 12 L34 20" stroke="currentColor" stroke-width="2" fill="none"/></svg></div>
+        <div><span class="pn">02</span><h3>Core Channels &amp; Frame Parts for Transformers</h3></div>
+      </div>
+      <div class="product-card">
+        <div class="product-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="8" y="6" width="32" height="36" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 14 L34 14 M14 22 L34 22 M14 30 L26 30" stroke="currentColor" stroke-width="2"/></svg></div>
+        <div><span class="pn">03</span><h3>Control Panels</h3></div>
+      </div>
+      <div class="product-card">
+        <div class="product-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="6" y="28" width="36" height="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 28 L14 18 L34 18 L34 28" stroke="currentColor" stroke-width="2" fill="none"/></svg></div>
+        <div><span class="pn">04</span><h3>Machine Bases</h3></div>
+      </div>
+      <div class="product-card">
+        <div class="product-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M6 42 L24 6 L42 42 Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 42 L24 22 L34 42" stroke="currentColor" stroke-width="2" fill="none"/></svg></div>
+        <div><span class="pn">05</span><h3>Structural Engineering Products</h3></div>
+      </div>
+      <div class="product-card">
+        <div class="product-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="8" y="8" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 18 L40 18 M8 28 L40 28 M8 38 L40 38" stroke="currentColor" stroke-width="2"/></svg></div>
+        <div><span class="pn">06</span><h3>Heavy Duty Racks &amp; Bins</h3></div>
+      </div>
+      <div class="product-card">
+        <div class="product-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M24 4 L24 10 M24 38 L24 44 M4 24 L10 24 M38 24 L44 24 M9 9 L13.5 13.5 M34.5 34.5 L39 39 M9 39 L13.5 34.5 M34.5 13.5 L39 9" stroke="currentColor" stroke-width="2"/></svg></div>
+        <div><span class="pn">07</span><h3>Fabrication of Gear Housings</h3></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MACHINERY ============ -->
+<section class="machinery" id="machinery">
+  <div class="container">
+    <p class="section-eyebrow">// Equipment List</p>
+    <h2 class="section-title">Machinery</h2>
+    <p class="section-lead">A working snapshot of the equipment on our shop floor &mdash; the same list that goes out with every vendor qualification packet.</p>
+    <div class="table-wrap">
+      <table class="machine-table">
+        <thead>
+          <tr><th>#</th><th>Machine</th><th>Make</th><th>Qty.</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>01</td><td>CNC Laser Cutting M/C, 3 KW</td><td>Senfeng</td><td>1</td></tr>
+          <tr><td>02</td><td>CNC Laser Cutting M/C, 1.5 KW</td><td>Senfeng</td><td>1</td></tr>
+          <tr><td>03</td><td>Bandsaw Cutting Machine</td><td>Universal</td><td>1</td></tr>
+          <tr><td>04</td><td>Hydraulic Shearing Machine</td><td>Jekwin</td><td>1</td></tr>
+          <tr><td>05</td><td>Hydraulic Press Brake</td><td>Jekwin</td><td>1</td></tr>
+          <tr><td>06</td><td>Power Press, 40 Ton</td><td>PMT</td><td>2</td></tr>
+          <tr><td>07</td><td>MIG Welding Machine (CO2)</td><td>CWA</td><td>24</td></tr>
+          <tr><td>08</td><td>ARC Welding Machine</td><td>Transcare</td><td>7</td></tr>
+          <tr><td>09</td><td>Fly Wheel Press</td><td>KMC</td><td>2</td></tr>
+          <tr><td>10</td><td>Bench Grinder</td><td>Smart</td><td>1</td></tr>
+          <tr><td>11</td><td>Gas Cutting Equipment (PUG)</td><td>ESAB</td><td>1</td></tr>
+          <tr><td>12</td><td>Cut-Off Machine (3 Phase)</td><td>Fabcare</td><td>2</td></tr>
+          <tr><td>13</td><td>Magnetic Drilling M/C, 1&quot; Size</td><td>KPT</td><td>1</td></tr>
+          <tr><td>14</td><td>Power Operated Angle Grinder</td><td>Hitachi</td><td>4</td></tr>
+          <tr><td>15</td><td>Power Operated Orbital Sander</td><td>Hitachi</td><td>1</td></tr>
+          <tr><td>16</td><td>13mm Drilling Machine</td><td>Ralli Wolf</td><td>1</td></tr>
+          <tr><td>17</td><td>1&quot; Drilling Machine</td><td>Drillco</td><td>5</td></tr>
+          <tr><td>18</td><td>TIG Welding Machine</td><td>Supersonic</td><td>1</td></tr>
+          <tr><td>19</td><td>Spot Welding Machine</td><td>Jermex</td><td>1</td></tr>
+          <tr><td>20</td><td>EOT Crane, 10m Height of Lift</td><td>&mdash;</td><td>10T</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CUSTOMERS ============ -->
+<section class="customers" id="customers">
+  <div class="container">
+    <p class="section-eyebrow">// Who Trusts Us</p>
+    <h2 class="section-title">Our Customers</h2>
+    <div class="customer-grid">
+      <div class="customer-chip"><span class="cn">01</span>LUWA India Pvt. Ltd., Bangalore</div>
+      <div class="customer-chip"><span class="cn">02</span>Hitachi Energy India Ltd., Bangalore</div>
+      <div class="customer-chip"><span class="cn">03</span>Automotive Axles Ltd., Mysore</div>
+      <div class="customer-chip"><span class="cn">04</span>DISA India Limited, Tumkur</div>
+      <div class="customer-chip"><span class="cn">05</span>VST Tillers &amp; Tractors Ltd., Mysore</div>
+      <div class="customer-chip"><span class="cn">06</span>Mahindra CIE Automotive Ltd., Bangalore</div>
+      <div class="customer-chip"><span class="cn">07</span>Sri Lakshmi Venkateshwara Engg., Bangalore</div>
+      <div class="customer-chip"><span class="cn">08</span>Powercore Industries Pvt. Ltd., Bangalore</div>
+      <div class="customer-chip"><span class="cn">09</span>Wipro Automation Pvt. Ltd., Bangalore</div>
+      <div class="customer-chip"><span class="cn">10</span>Karnataka Vidyuth Karakhane Ltd., Bangalore</div>
+      <div class="customer-chip"><span class="cn">11</span>Rane (Madras) Ltd., Mysore</div>
+      <div class="customer-chip"><span class="cn">12</span>Laxmi Hydraulics Pvt. Ltd., Solapur</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUALITY ============ -->
+<section class="quality">
+  <div class="container quality-grid">
+    <div>
+      <p class="section-eyebrow" style="color: var(--accent);">// Certified Quality</p>
+      <h2>ISO 9001:2008 Certified Quality</h2>
+      <p>Every product is delivered within well-defined quality systems aligned to ISO 9001:2008 certification guidelines &mdash; from raw material sourcing to final finishing.</p>
+    </div>
+    <div class="quality-badges">
+      <div class="qbadge"><span class="qval">ISO</span><span class="qlabel">9001:2008 Certified</span></div>
+      <div class="qbadge"><span class="qval">SBI</span><span class="qlabel">Backed Finance</span></div>
+      <div class="qbadge"><span class="qval">19+</span><span class="qlabel">Skilled Employees</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT / FOOTER ============ -->
+<footer class="site-footer" id="contact">
+  <div class="container footer-grid">
+    <div class="footer-main">
+      <h2>Let&rsquo;s talk about your next fabrication job.</h2>
+      <p>Send drawings, specs, or just a description of what you need cut, bent or welded &mdash; we&rsquo;ll come back with a quote.</p>
+      <div class="footer-contacts">
+        <a href="mailto:tanishblr@gmail.com" class="contact-line">
+          <span class="contact-label">General Enquiries</span>
+          <span class="contact-value">tanishblr@gmail.com</span>
+        </a>
+        <a href="mailto:tanishlaser@gmail.com" class="contact-line">
+          <span class="contact-label">Laser Division</span>
+          <span class="contact-value">tanishlaser@gmail.com</span>
+        </a>
+        <a href="tel:+919845845410" class="contact-line">
+          <span class="contact-label">Director &mdash; Vijaykumar Desai</span>
+          <span class="contact-value">+91 98458 45410</span>
+        </a>
+      </div>
+    </div>
+    <div class="footer-address">
+      <h3>Tanish Technologies Pvt. Ltd.</h3>
+      <p class="tagline">An ISO 9001:2008 Certified Company</p>
+      <address>
+        No. 38/1, 6, 7, 8, 9, Balaji Nagar,<br>
+        Thigalarapalya Main Road, Karivobanahalli,<br>
+        Peenya Industrial Area,<br>
+        Bengaluru &ndash; 560 058, India
+      </address>
+      <div class="footer-meta">
+        <span>GSTIN: 29AACCT6867H1ZS</span>
+        <span>Directors: Sunilkumar Surpur &middot; Vijaykumar Desai</span>
+        <span>Incorporated 01 July 2007</span>
+      </div>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>&copy; <span id="year"></span> Tanish Technologies Pvt. Ltd. All rights reserved.</p>
+    <p>Industrial fabrication &amp; precision sheet metal &mdash; Peenya, Bangalore</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.querySelector('.main-nav');
+  toggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+  document.querySelectorAll('.main-nav a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+</script>
+</body>
+</html>
